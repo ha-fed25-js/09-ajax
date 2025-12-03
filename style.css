@@ -43,3 +43,7 @@ hr {
 	border-color: rgb(13, 46, 93);
 	box-shadow: 0 0em 0.2em rgb(13, 46, 93);
 }
+
+ul, ol {
+	margin: 0.5em 1em;
+}
