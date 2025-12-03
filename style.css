@@ -47,3 +47,9 @@ hr {
 ul, ol {
 	margin: 0.5em 1em;
 }
+
+#snippet-display {
+	display: flex;
+	flex-direction: column;
+	gap: 0.3em;
+}
